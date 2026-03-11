@@ -1,0 +1,1 @@
+"""Market impact simulation package."""
